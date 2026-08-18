@@ -1,3 +1,5 @@
+
+
 # mongoose-easy-types
 Advanced modeling with mongoose.
 
@@ -131,7 +133,7 @@ var schema = mongoose.Schema({
 
 
 ### Plugin Functions
-* Model.seed(count); // Static Method
+* Model.seed(count, callback); // Static Method
 * Model.fake(count); // Static Method
 * modelInstance.fake(['optional fields arr']); // Instance Method
 
